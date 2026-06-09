@@ -1,0 +1,57 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg: #000000;
+  --bg-1: #0C0C0C;
+  --bg-2: #141414;
+  --bg-3: #1C1C1C;
+  --accent: #FFE500;
+  --accent-dim: rgba(255,229,0,0.08);
+  --green: #00FF87;
+  --green-dim: rgba(0,255,135,0.08);
+  --red: #FF3B3B;
+  --red-dim: rgba(255,59,59,0.08);
+  --text: #FFFFFF;
+  --text-2: #555555;
+  --text-3: #333333;
+  --border: #1E1E1E;
+  --border-2: #2A2A2A;
+  --font: 'Inter', sans-serif;
+  --font-display: 'Anton', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+}
+
+body {
+  background: #050505;
+  font-family: var(--font);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 32px 0 64px;
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+input[type=range] {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 2px;
+  background: var(--border-2);
+  outline: none;
+  cursor: pointer;
+}
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  background: var(--accent);
+  cursor: pointer;
+}
+input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; }
